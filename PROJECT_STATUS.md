@@ -1,5 +1,15 @@
 # Estado de Henris Gallery Experience
 
+## HENRIS Creative Studio · 2026-12-20
+
+Skill local de Codex para auditar Instagram y referentes, documentar identidad, planificar campañas y producir piezas de cuadros desde fotos. Invocación con `$henris-creative-studio`. Fuente versionada en `tools/henris-creative-studio`, copia activa en `~/.codex/skills/henris-creative-studio`. Mantenerlas sincronizadas al editar.
+
+- `quick_validate.py` correcto en ambas copias. Cinco enlaces internos resueltos, metadatos de interfaz válidos y copias comparadas sin diferencias.
+- `python scripts/reel.py crear` con patrones de prueba horizontal PNG y vertical JPG. MP4 H.264 1080 × 1920, 30 fps, 5 y 4 segundos, sin audio. Decodificación completa y revisión visual de inicio, mitad y final de ambos. `verificar` probado además por separado. Rechazó sobrescritura y título demasiado ancho.
+- Ensayo independiente de tres Historias con descripción ficticia sin foto, precio ni medidas. Propuso encuadres y consulta sin asignar valores inventados.
+- Pendientes de marketing. Confirmar Instagram y catálogo reales, auditar la marca y acordar la dirección creativa. Sin prueba de autodetección en una sesión nueva, reproducción en celular, audio ni campaña real.
+- No hubo publicación ni cambios en la web o sistemas comerciales. La URL de staging respondió HTTP 200. Sin push.
+
 ## Propuesta Gemini revisada · 2026-11-06
 
 - Publicada por separado en https://facundocapello-blip.github.io/henris-gallery-experience/staging/henris-propuesta-gemini-20261106/ con commit `03d8dfc`. La propuesta y la guía anterior responden HTTP 200, tienen HTML idéntico al repo y consola sin errores. Botón a la app comprobado con clic programático; workflow `42324890542` success.
