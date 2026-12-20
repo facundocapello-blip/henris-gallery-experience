@@ -1,0 +1,4 @@
+interface:
+  display_name: "HENRIS Creative Studio"
+  short_description: "Estrategia, Reels e Historias para Henris Gallery"
+  default_prompt: "Usá $henris-creative-studio para crear un Reel y tres Historias con la foto de este cuadro, sin filmar ni publicar."
