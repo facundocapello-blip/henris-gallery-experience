@@ -1,12 +1,12 @@
 # ESTADO — HENRIS GALLERY
 
 ## Continuidad (bloque de traspaso — se reescribe en cada sesión, ver `docs/PROTOCOLO-IA.md`)
-- Actualizado: 2026-11-30 · por: Claude Code (auditoría multi-IA)
+- Actualizado: 2026-12-20 · por: Codex
 - Carpeta oficial: `C:\Users\fcapello\work\proyectos\henris-gallery-experience`
-- Rama de trabajo: `main` · Commit base: `8a3e04b` (= `origin/main`) · Sin commitear: nada
-- Publicado: https://facundocapello-blip.github.io/henris-gallery-experience/staging/ · commit desplegado `8a3e04b` · HTTP 200 verificado 2026-11-30
+- Rama de trabajo: `main` · Commit base: `8a3e04b` · Preexistentes sin seguimiento: `.codex/hooks.json` y `docs/superpowers/plans/2026-11-07-prueba-cinco-minutos.md` (preservados)
+- Publicado: https://facundocapello-blip.github.io/henris-gallery-experience/staging/ · commit desplegado `8a3e04b` · HTTP 200 verificado 2026-12-20 (commit del despliegue según registro previo)
 - Estable / rollback: tag `estable-20261130` (`8a3e04b`)
-- En curso: nadie
+- En curso: Codex en main, skill local HENRIS Creative Studio y pruebas sintéticas.
 - Próxima tarea recomendada: Decidir qué hacer con los 12 PRs abiertos (#1, #6–#17); revisar la rama `rescate/prueba-cinco-minutos-20261130` (a6d70ac: cambio sin commitear de un worktree viejo de OpenCode en `preview/henris-propuesta-gemini-20261106/index.html`, rescatado el 30/11); pendientes de `PROJECT_STATUS.md`.
 - Ramas remotas abiertas: `approved/henris-panel-v2-visual-20261015`, `backup/main-before-compact-mapping-20261016`, `backup/main-before-henris-commercial-tour-20261015`, `backup/main-before-henris-howto-20261016`, `backup/main-before-mapping-guide-20261015`, `backup/main-before-qa-pr1-20261015`, `backup/main-before-v2-merge-20261015`, `feat/gallery-approved-experience`, `feat/henris-astra-dos-paneles`, `feat/henris-claude-haiku-original`, `feat/henris-gemini-original`, `feat/henris-mapeo-campos-origen`, `feat/henris-mapeo-compacto`, `feat/henris-mapeo-maqueta-v3-v1`, `feat/henris-mapeo-relaciones-pedido`, `feat/henris-matias-combinada-candidata`, `feat/henris-qwen-review-original`, `feat/henris-v4-gemini-integration`, `feat/henris-v4-iphone-real-appsheet`, `preview-mapeo-excel`, `preview-mapeo-muestra2`, `staging/henris-gemini-fusion-20261020`, `staging/henris-v4-20261019`
 - Ramas archivadas el 2026-11-30 (tag `archivo/<rama>`): `feat/henris-guia-mapeo`, `feat/henris-guia-uso-interactiva`, `feat/henris-panel-premium-v2`, `feat/henris-panel-real`, `feat/henris-presentacion-comercial`. Las 12 ramas `feat/*` con PR abierto se conservaron (también tienen tag `archivo/*`).
