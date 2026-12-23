@@ -21,8 +21,15 @@ git diff --check
 npm run test:e2e
 ```
 
-Necesita `node_modules` (`npm ci`, una sola vez; si el navegador de Playwright falta, pedir OK antes de descargarlo).
-Si no están instaladas, decirlo en el informe («e2e no corrido») y hacer igual el paso 3.
+Necesita `node_modules` (`npm ci`, una sola vez).
+
+En Windows, si falla con `Executable doesn't exist`, no descargar nada: usar un navegador ya instalado.
+
+```powershell
+$env:PLAYWRIGHT_CHROMIUM_EXECUTABLE="C:\Program Files\Google\Chrome\Application\chrome.exe"; npm run test:e2e
+```
+
+Falla conocida al 23/12 (anterior a esta skill): `guia-visual.spec.js`, «la captura del pedido aprovecha el espacio», solo en escritorio (310 px contra un mínimo de 320). Cualquier otra falla es nueva.
 
 ## 3. Mirar la página que cambió
 
