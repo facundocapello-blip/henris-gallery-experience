@@ -1,12 +1,13 @@
 # ESTADO — HENRIS GALLERY
 
 ## Continuidad (bloque de traspaso — se reescribe en cada sesión, ver `docs/PROTOCOLO-IA.md`)
-- Actualizado: 2026-12-20 · por: Codex
+- Actualizado: 2026-12-23 · por: Claude Code
 - Carpeta oficial: `C:\Users\fcapello\work\proyectos\henris-gallery-experience`
-- Rama de trabajo: `main` · Commit base: `c0ae900` · Preexistentes sin seguimiento: `.codex/hooks.json` y `docs/superpowers/plans/2026-11-07-prueba-cinco-minutos.md` (preservados)
+- Rama de trabajo: `main` · Commit base: `7c8272f` · Preexistentes sin seguimiento: `.codex/hooks.json` y `docs/superpowers/plans/2026-11-07-prueba-cinco-minutos.md` (preservados)
 - Publicado: https://facundocapello-blip.github.io/henris-gallery-experience/staging/ · commit desplegado `8a3e04b` · HTTP 200 verificado 2026-12-20 (commit del despliegue según registro previo)
 - Estable / rollback: tag `estable-20261130` (`8a3e04b`)
 - En curso: nadie. Sin cambios propios pendientes. Sin push ni despliegue.
+- Skill `verify` en `.claude/skills/verify/SKILL.md` (servidores en `.claude/launch.json`). Probada el 23/12: unit tests 6/6; app raíz a 1440 y 390 px (pedido de dos obras, dos pagos, saldo $0, sin errores de consola ni desborde); `staging/onboarding-20261031` a 390 px (carga sin errores ni desborde). e2e no corrido: falta `npm ci` (pendiente OK de Facundo para descargar).
 - HENRIS Creative Studio instalada en `~/.codex/skills/henris-creative-studio` y versionada en `tools/henris-creative-studio`. Validación y dos MP4 sintéticos correctos. Ver PROJECT_STATUS.md.
 - Próximo paso de marketing: confirmar el perfil oficial y relevar el estilo antes de fijar el manual. La demo no es catálogo.
 - Pendiente histórico de la demo (revalidar antes de actuar): Decidir qué hacer con los 12 PRs abiertos (#1, #6–#17); revisar la rama `rescate/prueba-cinco-minutos-20261130` (a6d70ac: cambio sin commitear de un worktree viejo de OpenCode en `preview/henris-propuesta-gemini-20261106/index.html`, rescatado el 30/11); pendientes de `PROJECT_STATUS.md`.
