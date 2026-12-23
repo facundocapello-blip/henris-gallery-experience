@@ -4,9 +4,9 @@
 - Actualizado: 2026-12-23 · por: Claude Code
 - Carpeta oficial: `C:\Users\fcapello\work\proyectos\henris-gallery-experience`
 - Rama de trabajo: `main` · Commit base: `20739d0` · Preexistentes sin seguimiento: `.codex/hooks.json` y `docs/superpowers/plans/2026-11-07-prueba-cinco-minutos.md` (preservados)
-- Publicado: https://facundocapello-blip.github.io/henris-gallery-experience/staging/ · commit desplegado `8a3e04b` · HTTP 200 verificado 2026-12-20 (commit del despliegue según registro previo)
+- Publicado: https://facundocapello-blip.github.io/henris-gallery-experience/staging/ · commit desplegado `0376754` (run `51461105114` exitoso, 23/12) · `/`, `/staging/` y guía visual con HTTP 200 e HTML igual al repo (SHA-256) · consola de `/staging/` sin errores
 - Estable / rollback: tag `estable-20261130` (`8a3e04b`)
-- En curso: nadie. Sin cambios propios pendientes. Sin push ni despliegue.
+- En curso: nadie. Sin cambios propios pendientes.
 - Skill `verify` en `.claude/skills/verify/SKILL.md` (servidores en `.claude/launch.json`). Probada el 23/12: unit tests 6/6; app raíz a 1440 y 390 px (pedido de dos obras, dos pagos, saldo $0, sin errores de consola ni desborde); `staging/onboarding-20261031` a 390 px (carga sin errores ni desborde). e2e (tras `npm ci`, con Chrome ya instalado): 20/20. Se bajó de 60 % a 55 % el ancho mínimo que pide `guia-visual.spec.js` (el marco de 340 px deja la captura en 310 px desde `b01bf87`; la página no cambió).
 - HENRIS Creative Studio instalada en `~/.codex/skills/henris-creative-studio` y versionada en `tools/henris-creative-studio`. Validación y dos MP4 sintéticos correctos. Ver PROJECT_STATUS.md.
 - Próximo paso de marketing: confirmar el perfil oficial y relevar el estilo antes de fijar el manual. La demo no es catálogo.
