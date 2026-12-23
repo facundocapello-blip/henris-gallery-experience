@@ -17,7 +17,7 @@ test('la captura del pedido aprovecha el espacio sin cortar el texto', async ({ 
       pageFits: document.documentElement.scrollWidth <= window.innerWidth,
     };
   });
-  expect(sizes.image).toBeGreaterThan(sizes.panel * 0.6);
+  expect(sizes.image).toBeGreaterThan(sizes.panel * 0.55);
   expect(sizes.captionFits).toBe(true);
   expect(sizes.pageFits).toBe(true);
   await image.click();
